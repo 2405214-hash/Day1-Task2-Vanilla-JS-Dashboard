@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Dashboard</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Product Dashboard</h1>
+      <p>Manage and explore your products</p>
+    </header>
+
+    <main>
+      <!-- Dashboard Controls -->
+      <section class="dashboard-controls">
+        <input type="text" id="searchInput" placeholder="Search products..." />
+
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="clothing">Clothing</option>
+          <option value="books">Books</option>
+        </select>
+
+        <select id="sortFilter">
+          <option value="default">Default Sorting</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+        </select>
+        <button id="resetButton" type="button">Reset Filters</button>
+      </section>
+
+      <!-- Product Count -->
+      <div class="product-info">
+        <h2>All Products</h2>
+        <p id="productCount">Showing products</p>
+      </div>
+
+      <!-- Products Container -->
+      <section id="productContainer" class="product-container"></section>
+
+      <!-- No Results Message -->
+      <p id="noResults">No products found.</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
